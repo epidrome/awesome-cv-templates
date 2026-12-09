@@ -66,6 +66,7 @@ There are (free or commercial) services that aid the user to fill-in and/or cust
 - [enhancecv](https://enhancv.com/) - Commercial service with variations of a single template. 
 - [resume.io](https://resume.io/) - Commercial service with several templates (professional, modern, simple).
 - [resumake](https://github.com/saadq/resumake.io) - Free service that supports the `JSON` resume standard and employs `LaTeX` templates.
+- [CareerBoom](https://careerboom.ai) - Freemium AI job search workspace with ATS-optimized resume and cover letter templates, keyword matching, and application tracking.
 
 
 ## Contribute
